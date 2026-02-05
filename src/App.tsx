@@ -69,8 +69,9 @@ function CryptoList() {
                   ${coin.current_price.toLocaleString()}
                 </p>
                 <p
-                  className={`font-bold text-lg ${coin.current_price >= 0 ? "text-red-600" : "text-green-400"}`}
+                  className={`font-bold text-lg ${coin.price_change_percentage_24h >= 0 ? "text-green-400" : "text-red-600"}`}
                 >
+                  {coin.price_change_percentage_24h >= 0 ? "+" : ""}
                   {coin.price_change_percentage_24h.toFixed(2)}%
                 </p>
                 <p className="font-bold text-white text-lg">
